@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate HTML, CSS, JS Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Web Project</h1>
+        <nav>
+            <a href="#contact">Contact Form</a>
+            <a href="#todo">To-Do List</a>
+        </nav>
+    </header>
+
+    <!-- ========== Contact Form Section ========== -->
+    <section id="contact" class="container">
+        <h2>Contact Form</h2>
+
+        <form id="contactForm">
+            <div class="form-group">
+                <label>Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label>Email:</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label>Message:</label>
+                <textarea id="message" placeholder="Write your message"></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+            <p id="formMsg"></p>
+        </form>
+    </section>
+
+    <!-- ========== Responsive Layout Demo ========== -->
+    <!-- <section id="layout" class="grid-demo">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+        <div class="box">Box 4</div>
+    </section> -->
+
+    <!-- ========== To-Do List Section ========== -->
+    <section id="todo" class="container">
+        <h2>To-Do List</h2>
+
+        <div class="todo-container">
+            <input type="text" id="todoInput" placeholder="Add a task">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <ul id="todoList"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
